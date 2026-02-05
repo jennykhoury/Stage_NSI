@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Une Histoire de l'Informatique</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="title">L'Évolution de <span class="highlight">l'Informatique</span></h1>
+            <p class="subtitle">Du calcul mécanique à l'ère du numérique</p>
+            <button id="start-btn" class="btn-primary">Commencer le Voyage</button>
+        </div>
+        <div class="hero-bg"></div>
+    </header>
+
+    <main class="timeline-container">
+        <div class="timeline-line"></div>
+        <!-- Timeline items will be injected here by JS -->
+        <div id="timeline"></div>
+    </main>
+
+    <footer>
+        <p>Créé pour les élèves de NSI - 2026</p>
+    </footer>
+
+    <!-- Modal for details -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modal-img" src="" alt="Détail" class="modal-image">
+            <h2 id="modal-title"></h2>
+            <p class="modal-year" id="modal-year"></p>
+            <p id="modal-desc"></p>
+            <div class="fun-fact-box">
+                <strong>Le Saviez-vous ?</strong>
+                <p id="modal-fact"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
